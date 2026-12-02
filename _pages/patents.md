@@ -5,26 +5,33 @@ permalink: /patents/
 author_profile: true
 ---
 
-## Patents
+## Invention Patents
 
-My patents and intellectual property achievements.
+{% assign patents = site.patents | where: "achievement_type", "Invention Patent" | sort: "date" | reverse %}
 
-{% assign patents = site.patents | sort: "date" | reverse %}
+{% for item in patents %}
 
-{% for patent in patents %}
-  <div style="margin-bottom: 25px;">
-    <h3>
-      <a href="{{ patent.url }}">{{ patent.title }}</a>
-    </h3>
+### [{{ item.title }}]({{ item.url }})
 
-    <p>
-      <strong>Inventors:</strong> {{ patent.inventors }}
-      <br>
-      <strong>Patent Number:</strong> {{ patent.patent_number }}
-      <br>
-      <strong>Status:</strong> {{ patent.status }}
-      <br>
-      <strong>Date:</strong> {{ patent.date | date: "%Y-%m-%d" }}
-    </p>
-  </div>
+- **Patent Number:** {{ item.patent_number }}
+- **Inventors:** {{ item.inventors }}
+- **Status:** {{ item.status }}
+- **Date:** {{ item.date | date: "%Y-%m-%d" }}
+
+{% endfor %}
+
+---
+
+## Software Copyrights
+
+{% assign software = site.patents | where: "achievement_type", "Software Copyright" | sort: "date" | reverse %}
+
+{% for item in software %}
+
+### [{{ item.title }}]({{ item.url }})
+
+- **Registration Number:** {{ item.registration_number }}
+- **Authors:** {{ item.authors }}
+- **Registration Date:** {{ item.registration_date | date: "%Y-%m-%d" }}
+
 {% endfor %}
