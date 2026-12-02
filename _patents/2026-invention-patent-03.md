@@ -2,6 +2,7 @@
 title: "一种基于跨模态特征分析的覆盖件缺陷定位和类型识别方法"
 collection: patents
 date: 2026-05-14
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "高海东; 陈维笠; 纪尧华; 陆雨雯"
 status: "Published"
