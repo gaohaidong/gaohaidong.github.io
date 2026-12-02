@@ -2,6 +2,7 @@
 title: "一种提示词驱动的逻辑异常图像样本生成方法"
 collection: patents
 date: 2026-12-31
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "高海东；卢梓钦；俞张怡；劳正烨；谭谞"
 status: "Filed"
