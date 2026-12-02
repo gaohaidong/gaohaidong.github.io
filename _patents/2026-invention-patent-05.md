@@ -2,6 +2,7 @@
 title: "一种基于可提示概念分割和空间层次匹配的工业图像逻辑异常检测方法"
 collection: patents
 date: 2026-06-30
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "高海东; 林羽童; 谭谞; 刘馨仪; 陆雨雯"
 status: "Published"
