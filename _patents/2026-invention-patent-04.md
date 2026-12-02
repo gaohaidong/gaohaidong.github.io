@@ -2,6 +2,7 @@
 title: "基于正交低秩自适应的持续无监督异常检测方法"
 collection: patents
 date: 2026-05-15
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "纪尧华; 谭谞; 陈超辉; 高海东; 梁荣华"
 status: "Published"
