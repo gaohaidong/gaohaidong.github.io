@@ -2,6 +2,7 @@
 title: "基于语义错误风险建模和解剖语义对齐的跨模态三维医学图像分割方法及装置"
 collection: patents
 date: 2026-12-31
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "高楠；朱俊超；高海东；彭卫兵；陈朋；梁荣华"
 status: "Filed"
