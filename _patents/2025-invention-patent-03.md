@@ -2,6 +2,7 @@
 title: "一种基于光照条件约束的汽车覆盖件表面异常缺陷合成与检测方法"
 collection: patents
 date: 2025-11-17
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "王传英; 高海东; 任立伟; 李坤; 侯晓宇; 王悦; 卢梓钦"
 status: "Published"
