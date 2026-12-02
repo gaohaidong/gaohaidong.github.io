@@ -2,6 +2,7 @@
 title: "基于概念提示与组件树匹配的免训练逻辑异常检测方法"
 collection: patents
 date: 2026-08-24
+achievement_type: "Invention Patent"
 patent_number: "ZL202611282375.0"
 inventors: "谭谞; 左阳阳; 高海东; 于洋; 江棨; 梁荣华"
 status: "Granted"
