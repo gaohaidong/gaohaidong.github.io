@@ -3,8 +3,8 @@
   level: "National"
   award: "Champion"
   award_zh: "冠军"
-  # students: "张三、李四、王五"
-  # supervisor: "高海东"
+  students: "高海东"
+  supervisor: ""
   year: 2019
   description: "餐盘脏污检测。"
 
@@ -13,8 +13,8 @@
   level: "National"
   award: "National Second Prize"
   award_zh: "二等奖"
-  # students: "张三、李四、王五"
-  # supervisor: "高海东"
+  students: "高海东"
+  supervisor: ""
   year: 2019
   description: "基于OCR的身份证要素提取。"
 
@@ -23,8 +23,8 @@
   level: "National"
   award: "The third place winner"
   award_zh: "第三名"
-  # students: "张三、李四、王五"
-  # supervisor: "高海东"
+  students: "高海东"
+  supervisor: ""
   year: 2019
   description: "文化传承—汉字书法多场景识别。"
 
@@ -33,8 +33,8 @@
   level: "Regional"
   award: "三等奖"
   award_zh: "三等奖"
-  # students: "张三、李四"
-  # supervisor: "高海东"
+  students: "高海东"
+  supervisor: ""
   year: 2018
   description: ""
 
@@ -43,8 +43,8 @@
   level: "National"
   award: "National Runner-up"
   award_zh: "亚军"
-  # students: "张三、李四、王五"
-  # supervisor: "高海东"
+  students: "高海东"
+  supervisor: ""
   year: 2018
   description: "交通卡口车辆信息精准识别大赛。"
 
@@ -53,8 +53,8 @@
   level: "Regional"
   award: "三等奖"
   award_zh: "三等奖"
-  # students: "张三、李四"
-  # supervisor: "高海东"
+  students: "高海东"
+  supervisor: ""
   year: 2019
   description: ""
 
