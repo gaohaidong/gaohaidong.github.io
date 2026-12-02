@@ -2,6 +2,7 @@
 title: "一种基于CLIP语义引导的盒监督覆盖件异常分割方法"
 collection: patents
 date: 2025-11-17
+achievement_type: "Invention Patent"
 patent_number: "ZL***.*"
 inventors: "高海东; 尤长河; 陈维笠"
 status: "Published"
